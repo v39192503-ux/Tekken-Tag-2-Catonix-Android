@@ -4,9 +4,18 @@ Repositório independente de acompanhamento do port Android de Catonix, mantido 
 
 ## Origem e créditos
 - Desenvolvedor do port: Catonix
-- Site do desenvolvedor: https://catonix.pages.dev/
-- Projeto separado de recompilação Wii U: https://github.com/Petexy/Golden-Fist-Launcher (não é a origem comprovada deste APK).
+- Site do desenvolvedor: https://volvisionmods.com/game/031HhYjW2XUhClXV8yYw
+- Base declarada pelo desenvolvedor na página de distribuição (Golden Fist Launcher): https://github.com/Petexy/Golden-Fist-Launcher (o código específico do port Android não foi localizado).
 - Marcas e conteúdo do jogo pertencem aos respectivos titulares.
+
+## Informações da página de distribuição
+- Nome anunciado: Tekken Tag Tournament 2 (Wii U Edition), por CATONIX.
+- Versão anunciada: 1.0; pacote anunciado: io.github.catonix.goldenfist.
+- Android 13 ou superior, 64 bits; pelo menos 1,5 GB livres além do arquivo do jogo.
+- A página informa que a primeira compilação pode levar até uma hora e recomenda GPU CHECK nas configurações.
+- Requer cópia própria do jogo europeu com update 16 em formato .wua. A página não inclui os dados do jogo neste APK.
+- Download e notas: [página de Catonix no Volvision Mods](https://volvisionmods.com/game/031HhYjW2XUhClXV8yYw).
+- A versão anunciada ainda não foi confirmada nos metadados internos do APK local. Não há autorização de espelhamento verificada.
 
 ## Registro do APK recebido
 - Nome: TekkenTag2_CATONIX_20.apk
@@ -16,7 +25,7 @@ Repositório independente de acompanhamento do port Android de Catonix, mantido 
 - Versão interna e compatibilidade por aparelho ainda não verificadas.
 
 ## Atualizações e downloads
-Consulte o site do desenvolvedor para downloads oficiais. Espelho de APKs somente mediante autorização de redistribuição do desenvolvedor e dos titulares aplicáveis. Nenhum APK foi publicado neste repositório até o momento.
+Consulte a página de distribuição acima para downloads. O link APK divulgado é https://volvision.link/r/ttt2-wii-apk . Espelho de APKs somente mediante autorização de redistribuição do desenvolvedor e dos titulares aplicáveis. Nenhum APK foi publicado neste repositório até o momento.
 
 Quando autorizado, usar GitHub Releases para os APKs, com versão, origem, SHA-256, data e notas de alterações. Preservar os arquivos originais sem modificações e não incluir dados do jogo.
 
